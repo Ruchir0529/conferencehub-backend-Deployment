@@ -1,0 +1,32 @@
+# Maven build
+target/
+*.jar
+*.war
+*.class
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+
+# Uploaded files (do not commit user uploads)
+uploads/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment — never commit real credentials
+.env
+.env.local
